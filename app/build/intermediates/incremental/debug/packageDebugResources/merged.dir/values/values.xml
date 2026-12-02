@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#F6F3FD</color>
+    <color name="gray">#7A7791</color>
+    <color name="green">#22A559</color>
+    <color name="primary">#5B2EC9</color>
+    <color name="primary_dark">#3F1D96</color>
+    <color name="primary_light">#EDE7FB</color>
+    <color name="red">#E53935</color>
+    <color name="text_dark">#1E1B3A</color>
+    <color name="white">#FFFFFF</color>
+    <style name="HeaderTitle">
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:layout_gravity">center</item>
+    </style>
+    <style name="SectionTitle">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_dark</item>
+    </style>
+    <style name="Theme.StudentTaskManager" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorSecondary">@color/primary</item>
+        <item name="android:statusBarColor">@color/primary</item>
+        <item name="android:windowBackground">@color/bg</item>
+    </style>
+</resources>

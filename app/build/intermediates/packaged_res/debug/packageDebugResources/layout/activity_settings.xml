@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/bg" android:orientation="vertical">
+
+    <FrameLayout android:layout_width="match_parent" android:layout_height="56dp" android:background="@color/primary">
+        <TextView style="@style/HeaderTitle" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="Settings" />
+    </FrameLayout>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:orientation="vertical" android:padding="20dp">
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnClearCompleted"
+            android:layout_width="match_parent" android:layout_height="54dp"
+            android:text="Clear Completed Tasks" android:textAllCaps="false"
+            app:backgroundTint="@color/primary" app:cornerRadius="14dp" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnClearAll"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="match_parent" android:layout_height="54dp"
+            android:layout_marginTop="12dp" android:text="Delete All Tasks"
+            android:textAllCaps="false" android:textColor="@color/red"
+            app:cornerRadius="14dp" app:strokeColor="@color/red" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="30dp" android:gravity="center"
+            android:text="Student Task Manager v1.0\nPlan • Organize • Complete"
+            android:textColor="@color/gray" />
+    </LinearLayout>
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNav" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:background="@color/white"
+        app:itemIconTint="@color/nav_color" app:itemTextColor="@color/nav_color"
+        app:menu="@menu/bottom_nav" />
+</LinearLayout>
